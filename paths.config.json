@@ -1,0 +1,74 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-02T04:41:30.907+09:00",
+      "bytes": 1213829834
+    },
+    {
+      "timestamp": "2026-12-02T05:00:49.791+09:00",
+      "bytes": 1349522738
+    },
+    {
+      "timestamp": "2026-12-02T05:47:39.875+09:00",
+      "bytes": 1489161757
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": true,
+  "region_blocks": {
+    "hokkaido": ["01"],
+    "tohoku": ["02", "03", "04", "05", "06", "07"],
+    "kanto": ["08", "09", "10", "11", "12", "13", "14"],
+    "chubu": ["15", "16", "17", "18", "19", "20", "21", "22", "23", "24"],
+    "kansai": ["25", "26", "27", "28", "29", "30"],
+    "chugoku": ["31", "32", "33", "34", "35"],
+    "shikoku": ["36", "37", "38", "39"],
+    "kyushu": ["40", "41", "42", "43", "44", "45", "46", "47"]
+  },
+  "paths": {
+    "hokkaido": {
+      "relPath": "../MSAB_PD_raw_pmtiles_hokkaido",
+      "bytes": 151840336
+    },
+    "tohoku": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku",
+      "bytes": 182289361
+    },
+    "kanto": {
+      "relPath": "../MSAB_PD_raw_pmtiles_kanto",
+      "bytes": 159043969
+    },
+    "chubu": {
+      "relPath": "../MSAB_PD_raw_pmtiles_chubu",
+      "bytes": 257768517
+    },
+    "kansai": {
+      "relPath": "../MSAB_PD_raw_pmtiles_kansai",
+      "bytes": 144616870
+    },
+    "chugoku": {
+      "relPath": "../MSAB_PD_raw_pmtiles_chugoku",
+      "bytes": 107086976
+    },
+    "shikoku": {
+      "relPath": "../MSAB_PD_raw_pmtiles_shikoku",
+      "bytes": 55435809
+    },
+    "kyushu": {
+      "relPath": "../MSAB_PD_raw_pmtiles_kyushu",
+      "bytes": 155747996
+    }
+  },
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\MSAB_PD_raw_pmtiles\\paths.config.json"
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "updatedAt": "2026-12-06T00:14:04.034+09:00",
+  "releases": {
+    "MSAB_PD_01300.pmtiles": {
+      "fileName": "MSAB_PD_01300.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01300.pmtiles",
+      "tag": "latest",
+      "bytes": 18187208,
+      "sizeGiB": 0.017,
+      "uploadedAt": "2026-12-06T00:08:23.478+09:00"
+    },
+    "MSAB_PD_01330.pmtiles": {
+      "fileName": "MSAB_PD_01330.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01330.pmtiles",
+      "tag": "latest",
+      "bytes": 7727279,
+      "sizeGiB": 0.007,
+      "uploadedAt": "2026-12-06T00:08:27.968+09:00"
+    },
+    "MSAB_PD_01390.pmtiles": {
+      "fileName": "MSAB_PD_01390.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01390.pmtiles",
+      "tag": "latest",
+      "bytes": 8212988,
+      "sizeGiB": 0.008,
+      "uploadedAt": "2026-12-06T00:08:33.060+09:00"
+    },
+    "MSAB_PD_01450.pmtiles": {
+      "fileName": "MSAB_PD_01450.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01450.pmtiles",
+      "tag": "latest",
+      "bytes": 18060997,
+      "sizeGiB": 0.017,
+      "uploadedAt": "2026-12-06T00:08:38.857+09:00"
+    },
+    "MSAB_PD_01570.pmtiles": {
+      "fileName": "MSAB_PD_01570.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01570.pmtiles",
+      "tag": "latest",
+      "bytes": 7283528,
+      "sizeGiB": 0.007,
+      "uploadedAt": "2026-12-06T00:08:43.331+09:00"
+    },
+    "MSAB_PD_01660.pmtiles": {
+      "fileName": "MSAB_PD_01660.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01660.pmtiles",
+      "tag": "latest",
+      "bytes": 9655941,
+      "sizeGiB": 0.009,
+      "uploadedAt": "2026-12-06T00:08:47.987+09:00"
+    },
+    "MSAB_PD_01630.pmtiles": {
+      "fileName": "MSAB_PD_01630.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01630.pmtiles",
+      "tag": "latest",
+      "bytes": 14829259,
+      "sizeGiB": 0.014,
+      "uploadedAt": "2026-12-06T00:08:52.291+09:00"
+    },
+    "MSAB_PD_01540.pmtiles": {
+      "fileName": "MSAB_PD_01540.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01540.pmtiles",
+      "tag": "latest",
+      "bytes": 15228379,
+      "sizeGiB": 0.014,
+      "uploadedAt": "2026-12-06T00:08:57.307+09:00"
+    },
+    "MSAB_PD_01420.pmtiles": {
+      "fileName": "MSAB_PD_01420.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01420.pmtiles",
+      "tag": "latest",
+      "bytes": 12830768,
+      "sizeGiB": 0.012,
+      "uploadedAt": "2026-12-06T00:09:02.337+09:00"
+    },
+    "MSAB_PD_01480.pmtiles": {
+      "fileName": "MSAB_PD_01480.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01480.pmtiles",
+      "tag": "latest",
+      "bytes": 4960885,
+      "sizeGiB": 0.005,
+      "uploadedAt": "2026-12-06T00:09:07.208+09:00"
+    },
+    "MSAB_PD_01510.pmtiles": {
+      "fileName": "MSAB_PD_01510.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01510.pmtiles",
+      "tag": "latest",
+      "bytes": 6706975,
+      "sizeGiB": 0.006,
+      "uploadedAt": "2026-12-06T00:09:12.191+09:00"
+    },
+    "MSAB_PD_01690.pmtiles": {
+      "fileName": "MSAB_PD_01690.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01690.pmtiles",
+      "tag": "latest",
+      "bytes": 6392182,
+      "sizeGiB": 0.006,
+      "uploadedAt": "2026-12-06T00:09:17.860+09:00"
+    },
+    "MSAB_PD_01360.pmtiles": {
+      "fileName": "MSAB_PD_01360.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01360.pmtiles",
+      "tag": "latest",
+      "bytes": 4172952,
+      "sizeGiB": 0.004,
+      "uploadedAt": "2026-12-06T00:09:21.764+09:00"
+    },
+    "MSAB_PD_01600.pmtiles": {
+      "fileName": "MSAB_PD_01600.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_01600.pmtiles",
+      "tag": "latest",
+      "bytes": 5389691,
+      "sizeGiB": 0.005,
+      "uploadedAt": "2026-12-06T00:09:25.828+09:00"
+    },
+    "MSAB_PD_02.pmtiles": {
+      "fileName": "MSAB_PD_02.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_02.pmtiles",
+      "tag": "latest",
+      "bytes": 24853817,
+      "sizeGiB": 0.023,
+      "uploadedAt": "2026-12-06T00:09:32.415+09:00"
+    },
+    "MSAB_PD_03.pmtiles": {
+      "fileName": "MSAB_PD_03.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_03.pmtiles",
+      "tag": "latest",
+      "bytes": 29649223,
+      "sizeGiB": 0.028,
+      "uploadedAt": "2026-12-06T00:09:39.550+09:00"
+    },
+    "MSAB_PD_04.pmtiles": {
+      "fileName": "MSAB_PD_04.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_04.pmtiles",
+      "tag": "latest",
+      "bytes": 26516947,
+      "sizeGiB": 0.025,
+      "uploadedAt": "2026-12-06T00:09:46.275+09:00"
+    },
+    "MSAB_PD_05.pmtiles": {
+      "fileName": "MSAB_PD_05.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_05.pmtiles",
+      "tag": "latest",
+      "bytes": 26380159,
+      "sizeGiB": 0.025,
+      "uploadedAt": "2026-12-06T00:09:52.681+09:00"
+    },
+    "MSAB_PD_06.pmtiles": {
+      "fileName": "MSAB_PD_06.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_06.pmtiles",
+      "tag": "latest",
+      "bytes": 23538991,
+      "sizeGiB": 0.022,
+      "uploadedAt": "2026-12-06T00:09:58.825+09:00"
+    },
+    "MSAB_PD_07.pmtiles": {
+      "fileName": "MSAB_PD_07.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_07.pmtiles",
+      "tag": "latest",
+      "bytes": 37774404,
+      "sizeGiB": 0.035,
+      "uploadedAt": "2026-12-06T00:10:06.906+09:00"
+    },
+    "MSAB_PD_08.pmtiles": {
+      "fileName": "MSAB_PD_08.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_08.pmtiles",
+      "tag": "latest",
+      "bytes": 24421859,
+      "sizeGiB": 0.023,
+      "uploadedAt": "2026-12-06T00:10:12.872+09:00"
+    },
+    "MSAB_PD_09.pmtiles": {
+      "fileName": "MSAB_PD_09.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_09.pmtiles",
+      "tag": "latest",
+      "bytes": 17065179,
+      "sizeGiB": 0.016,
+      "uploadedAt": "2026-12-06T00:10:18.654+09:00"
+    },
+    "MSAB_PD_10.pmtiles": {
+      "fileName": "MSAB_PD_10.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_10.pmtiles",
+      "tag": "latest",
+      "bytes": 16004505,
+      "sizeGiB": 0.015,
+      "uploadedAt": "2026-12-06T00:10:24.393+09:00"
+    },
+    "MSAB_PD_11.pmtiles": {
+      "fileName": "MSAB_PD_11.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_11.pmtiles",
+      "tag": "latest",
+      "bytes": 21662550,
+      "sizeGiB": 0.02,
+      "uploadedAt": "2026-12-06T00:10:30.389+09:00"
+    },
+    "MSAB_PD_12.pmtiles": {
+      "fileName": "MSAB_PD_12.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_12.pmtiles",
+      "tag": "latest",
+      "bytes": 27765593,
+      "sizeGiB": 0.026,
+      "uploadedAt": "2026-12-06T00:10:37.086+09:00"
+    },
+    "MSAB_PD_13.pmtiles": {
+      "fileName": "MSAB_PD_13.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_13.pmtiles",
+      "tag": "latest",
+      "bytes": 18398719,
+      "sizeGiB": 0.017,
+      "uploadedAt": "2026-12-06T00:10:43.051+09:00"
+    },
+    "MSAB_PD_14.pmtiles": {
+      "fileName": "MSAB_PD_14.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_14.pmtiles",
+      "tag": "latest",
+      "bytes": 18057840,
+      "sizeGiB": 0.017,
+      "uploadedAt": "2026-12-06T00:10:49.044+09:00"
+    },
+    "MSAB_PD_15.pmtiles": {
+      "fileName": "MSAB_PD_15.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_15.pmtiles",
+      "tag": "latest",
+      "bytes": 38638786,
+      "sizeGiB": 0.036,
+      "uploadedAt": "2026-12-06T00:10:56.395+09:00"
+    },
+    "MSAB_PD_16.pmtiles": {
+      "fileName": "MSAB_PD_16.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_16.pmtiles",
+      "tag": "latest",
+      "bytes": 15539395,
+      "sizeGiB": 0.014,
+      "uploadedAt": "2026-12-06T00:11:01.889+09:00"
+    },
+    "MSAB_PD_17.pmtiles": {
+      "fileName": "MSAB_PD_17.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_17.pmtiles",
+      "tag": "latest",
+      "bytes": 16750482,
+      "sizeGiB": 0.016,
+      "uploadedAt": "2026-12-06T00:11:08.065+09:00"
+    },
+    "MSAB_PD_18.pmtiles": {
+      "fileName": "MSAB_PD_18.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_18.pmtiles",
+      "tag": "latest",
+      "bytes": 14851544,
+      "sizeGiB": 0.014,
+      "uploadedAt": "2026-12-06T00:11:13.172+09:00"
+    },
+    "MSAB_PD_19.pmtiles": {
+      "fileName": "MSAB_PD_19.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_19.pmtiles",
+      "tag": "latest",
+      "bytes": 10323619,
+      "sizeGiB": 0.01,
+      "uploadedAt": "2026-12-06T00:11:18.060+09:00"
+    },
+    "MSAB_PD_20.pmtiles": {
+      "fileName": "MSAB_PD_20.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_20.pmtiles",
+      "tag": "latest",
+      "bytes": 26347113,
+      "sizeGiB": 0.025,
+      "uploadedAt": "2026-12-06T00:11:25.287+09:00"
+    },
+    "MSAB_PD_21.pmtiles": {
+      "fileName": "MSAB_PD_21.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_21.pmtiles",
+      "tag": "latest",
+      "bytes": 31461905,
+      "sizeGiB": 0.029,
+      "uploadedAt": "2026-12-06T00:11:32.444+09:00"
+    },
+    "MSAB_PD_22.pmtiles": {
+      "fileName": "MSAB_PD_22.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_22.pmtiles",
+      "tag": "latest",
+      "bytes": 25203833,
+      "sizeGiB": 0.023,
+      "uploadedAt": "2026-12-06T00:11:39.824+09:00"
+    },
+    "MSAB_PD_23.pmtiles": {
+      "fileName": "MSAB_PD_23.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_23.pmtiles",
+      "tag": "latest",
+      "bytes": 39490862,
+      "sizeGiB": 0.037,
+      "uploadedAt": "2026-12-06T00:11:48.659+09:00"
+    },
+    "MSAB_PD_24.pmtiles": {
+      "fileName": "MSAB_PD_24.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_24.pmtiles",
+      "tag": "latest",
+      "bytes": 19624521,
+      "sizeGiB": 0.018,
+      "uploadedAt": "2026-12-06T00:11:54.288+09:00"
+    },
+    "MSAB_PD_25.pmtiles": {
+      "fileName": "MSAB_PD_25.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_25.pmtiles",
+      "tag": "latest",
+      "bytes": 13394903,
+      "sizeGiB": 0.012,
+      "uploadedAt": "2026-12-06T00:11:59.332+09:00"
+    },
+    "MSAB_PD_26.pmtiles": {
+      "fileName": "MSAB_PD_26.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_26.pmtiles",
+      "tag": "latest",
+      "bytes": 28010404,
+      "sizeGiB": 0.026,
+      "uploadedAt": "2026-12-06T00:12:05.795+09:00"
+    },
+    "MSAB_PD_27.pmtiles": {
+      "fileName": "MSAB_PD_27.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_27.pmtiles",
+      "tag": "latest",
+      "bytes": 22599660,
+      "sizeGiB": 0.021,
+      "uploadedAt": "2026-12-06T00:12:10.888+09:00"
+    },
+    "MSAB_PD_28.pmtiles": {
+      "fileName": "MSAB_PD_28.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_28.pmtiles",
+      "tag": "latest",
+      "bytes": 40276646,
+      "sizeGiB": 0.038,
+      "uploadedAt": "2026-12-06T00:12:18.529+09:00"
+    },
+    "MSAB_PD_29.pmtiles": {
+      "fileName": "MSAB_PD_29.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_29.pmtiles",
+      "tag": "latest",
+      "bytes": 13444556,
+      "sizeGiB": 0.013,
+      "uploadedAt": "2026-12-06T00:12:23.456+09:00"
+    },
+    "MSAB_PD_30.pmtiles": {
+      "fileName": "MSAB_PD_30.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_30.pmtiles",
+      "tag": "latest",
+      "bytes": 15045737,
+      "sizeGiB": 0.014,
+      "uploadedAt": "2026-12-06T00:12:28.988+09:00"
+    },
+    "MSAB_PD_31.pmtiles": {
+      "fileName": "MSAB_PD_31.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_31.pmtiles",
+      "tag": "latest",
+      "bytes": 12410233,
+      "sizeGiB": 0.012,
+      "uploadedAt": "2026-12-06T00:12:34.261+09:00"
+    },
+    "MSAB_PD_32.pmtiles": {
+      "fileName": "MSAB_PD_32.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_32.pmtiles",
+      "tag": "latest",
+      "bytes": 15563586,
+      "sizeGiB": 0.014,
+      "uploadedAt": "2026-12-06T00:12:39.585+09:00"
+    },
+    "MSAB_PD_33.pmtiles": {
+      "fileName": "MSAB_PD_33.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_33.pmtiles",
+      "tag": "latest",
+      "bytes": 25583227,
+      "sizeGiB": 0.024,
+      "uploadedAt": "2026-12-06T00:12:46.933+09:00"
+    },
+    "MSAB_PD_34.pmtiles": {
+      "fileName": "MSAB_PD_34.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_34.pmtiles",
+      "tag": "latest",
+      "bytes": 25995128,
+      "sizeGiB": 0.024,
+      "uploadedAt": "2026-12-06T00:12:53.425+09:00"
+    },
+    "MSAB_PD_35.pmtiles": {
+      "fileName": "MSAB_PD_35.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_35.pmtiles",
+      "tag": "latest",
+      "bytes": 21046829,
+      "sizeGiB": 0.02,
+      "uploadedAt": "2026-12-06T00:12:59.293+09:00"
+    },
+    "MSAB_PD_36.pmtiles": {
+      "fileName": "MSAB_PD_36.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_36.pmtiles",
+      "tag": "latest",
+      "bytes": 9909640,
+      "sizeGiB": 0.009,
+      "uploadedAt": "2026-12-06T00:13:04.361+09:00"
+    },
+    "MSAB_PD_37.pmtiles": {
+      "fileName": "MSAB_PD_37.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_37.pmtiles",
+      "tag": "latest",
+      "bytes": 6791883,
+      "sizeGiB": 0.006,
+      "uploadedAt": "2026-12-06T00:13:08.218+09:00"
+    },
+    "MSAB_PD_38.pmtiles": {
+      "fileName": "MSAB_PD_38.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_38.pmtiles",
+      "tag": "latest",
+      "bytes": 17491494,
+      "sizeGiB": 0.016,
+      "uploadedAt": "2026-12-06T00:13:13.907+09:00"
+    },
+    "MSAB_PD_39.pmtiles": {
+      "fileName": "MSAB_PD_39.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_39.pmtiles",
+      "tag": "latest",
+      "bytes": 17105426,
+      "sizeGiB": 0.016,
+      "uploadedAt": "2026-12-06T00:13:18.870+09:00"
+    },
+    "MSAB_PD_40.pmtiles": {
+      "fileName": "MSAB_PD_40.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_40.pmtiles",
+      "tag": "latest",
+      "bytes": 28241632,
+      "sizeGiB": 0.026,
+      "uploadedAt": "2026-12-06T00:13:25.697+09:00"
+    },
+    "MSAB_PD_41.pmtiles": {
+      "fileName": "MSAB_PD_41.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_41.pmtiles",
+      "tag": "latest",
+      "bytes": 10078147,
+      "sizeGiB": 0.009,
+      "uploadedAt": "2026-12-06T00:13:30.763+09:00"
+    },
+    "MSAB_PD_42.pmtiles": {
+      "fileName": "MSAB_PD_42.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_42.pmtiles",
+      "tag": "latest",
+      "bytes": 21620292,
+      "sizeGiB": 0.02,
+      "uploadedAt": "2026-12-06T00:13:36.789+09:00"
+    },
+    "MSAB_PD_43.pmtiles": {
+      "fileName": "MSAB_PD_43.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_43.pmtiles",
+      "tag": "latest",
+      "bytes": 20460465,
+      "sizeGiB": 0.019,
+      "uploadedAt": "2026-12-06T00:13:42.158+09:00"
+    },
+    "MSAB_PD_44.pmtiles": {
+      "fileName": "MSAB_PD_44.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_44.pmtiles",
+      "tag": "latest",
+      "bytes": 16135464,
+      "sizeGiB": 0.015,
+      "uploadedAt": "2026-12-06T00:13:48.017+09:00"
+    },
+    "MSAB_PD_45.pmtiles": {
+      "fileName": "MSAB_PD_45.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_45.pmtiles",
+      "tag": "latest",
+      "bytes": 16814882,
+      "sizeGiB": 0.016,
+      "uploadedAt": "2026-12-06T00:13:53.860+09:00"
+    },
+    "MSAB_PD_46.pmtiles": {
+      "fileName": "MSAB_PD_46.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_46.pmtiles",
+      "tag": "latest",
+      "bytes": 21897285,
+      "sizeGiB": 0.02,
+      "uploadedAt": "2026-12-06T00:13:59.761+09:00"
+    },
+    "MSAB_PD_47.pmtiles": {
+      "fileName": "MSAB_PD_47.pmtiles",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_pmtiles/releases/download/latest/MSAB_PD_47.pmtiles",
+      "tag": "latest",
+      "bytes": 9132473,
+      "sizeGiB": 0.009,
+      "uploadedAt": "2026-12-06T00:14:04.035+09:00"
+    }
+  }
+}

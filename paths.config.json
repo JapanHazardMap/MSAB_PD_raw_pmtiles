@@ -1,0 +1,99 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": true,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-09T05:57:40.106+09:00",
+      "bytes": 1214096985
+    },
+    {
+      "timestamp": "2026-12-09T11:37:11.360+09:00",
+      "bytes": 1214753393
+    },
+    {
+      "timestamp": "2026-12-09T11:50:47.118+09:00",
+      "bytes": 1214753393
+    },
+    {
+      "timestamp": "2026-12-09T13:19:49.222+09:00",
+      "bytes": 1214753393
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": true,
+  "splitTier": "region_2_blocks",
+  "region_blocks": {
+    "east_japan": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "19",
+      "20",
+      "22"
+    ],
+    "west_japan": [
+      "16",
+      "17",
+      "18",
+      "21",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47"
+    ]
+  },
+  "paths": {
+    "east_japan": {
+      "relPath": "../MSAB_PD_raw_pmtiles_east_japan",
+      "bytes": 603369295
+    },
+    "west_japan": {
+      "relPath": "../MSAB_PD_raw_pmtiles_west_japan",
+      "bytes": 611384098
+    }
+  },
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\MSAB_PD_raw_pmtiles\\paths.config.json"
+  },
+  "pagedDatasets": {}
+}
